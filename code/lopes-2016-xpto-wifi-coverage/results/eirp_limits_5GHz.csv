@@ -1,0 +1,10 @@
+scenario,eirp_limit_dBm,operational_pct,room6_pct,room7_pct
+report,as designed,100.0,100.0,100.0
+report,30,100.0,100.0,100.0
+report,23,100.0,100.0,100.0
+middle,as designed,100.0,100.0,100.0
+middle,30,100.0,100.0,100.0
+middle,23,100.0,100.0,100.0
+severe,as designed,100.0,100.0,100.0
+severe,30,100.0,100.0,100.0
+severe,23,100.0,100.0,100.0

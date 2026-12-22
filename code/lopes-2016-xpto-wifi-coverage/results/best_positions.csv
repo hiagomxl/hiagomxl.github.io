@@ -1,0 +1,13 @@
+scenario,n_APs,pct_both_bands,positions_m
+report,1,66.1,"7.6,14.6 (Hall)"
+report,2,100.0,"27.6,4.6 (Room 5); 9.6,14.6 (Hall)"
+report,3,100.0,"22.6,20.6 (Hall); 10.6,2.6 (Room 2); 26.6,18.6 (Hall)"
+report,4,100.0,"27.6,4.6 (Room 5); 22.6,0.6 (Room 5); 2.6,20.6 (Room 7); 8.6,14.6 (Hall)"
+middle,1,61.3,"7.6,14.6 (Hall)"
+middle,2,97.0,"11.6,3.6 (Room 3); 24.6,14.6 (Hall)"
+middle,3,100.0,"32.6,11.6 (Room 6); 11.6,3.6 (Room 3); 0.6,14.6 (Room 7)"
+middle,4,100.0,"11.6,3.6 (Room 3); 24.6,11.6 (Room 6); 2.6,20.6 (Room 7); 8.6,14.6 (Hall)"
+severe,1,60.7,"4.6,14.6 (Hall)"
+severe,2,87.9,"17.6,0.6 (Room 4); 7.6,14.6 (Hall)"
+severe,3,95.3,"17.6,0.6 (Room 4); 7.6,14.6 (Hall); 30.6,11.6 (Room 6)"
+severe,4,100.0,"17.6,0.6 (Room 4); 30.6,11.6 (Room 6); 0.6,0.6 (Room 1); 8.6,14.6 (Hall)"
