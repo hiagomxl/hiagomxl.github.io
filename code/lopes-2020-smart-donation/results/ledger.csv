@@ -1,0 +1,11 @@
+item,value
+records,27170
+daily_roots,365
+trials_each,1000
+detected_alter,1000
+detected_delete,1000
+detected_insert,1000
+inclusion_proofs_ok_of_200,200
+max_hashes_in_proof,15
+proof_bytes,480
+ceil_log2_n,15

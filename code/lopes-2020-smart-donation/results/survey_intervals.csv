@@ -1,0 +1,40 @@
+question,answer,n,pct,ci95_low,ci95_high
+sexo,Masculino,38,69.1,56.0,79.7
+sexo,Feminino,17,30.9,20.3,44.0
+instalaria,Sim,37,67.3,54.1,78.2
+instalaria,Talvez,14,25.5,15.8,38.3
+instalaria,Não,4,7.3,2.9,17.3
+recorrente,Talvez,26,47.3,34.7,60.2
+recorrente,Sim,26,47.3,34.7,60.2
+recorrente,Não,3,5.5,1.9,14.9
+empresas_podem_colaborar,Sim,53,96.4,87.7,99.0
+empresas_podem_colaborar,Não,2,3.6,1.0,12.3
+ja_fez_acao_social,Sim,47,85.5,73.8,92.4
+ja_fez_acao_social,Não,5,9.1,3.9,19.6
+ja_fez_acao_social,"Não, mas pretendo fazer",3,5.5,1.9,14.9
+recebe_informacao,Pouca informação,23,41.8,29.7,55.0
+recebe_informacao,Informações regulares,16,29.1,18.8,42.1
+recebe_informacao,Nenhuma informação,14,25.5,15.8,38.3
+recebe_informacao,Muita informação,2,3.6,1.0,12.3
+grupo_que_mais_se_beneficia,Comunidades carentes,30,54.5,41.5,67.0
+grupo_que_mais_se_beneficia,Orfanatos,9,16.4,8.9,28.3
+grupo_que_mais_se_beneficia,Asilos,7,12.7,6.3,24.0
+grupo_que_mais_se_beneficia,Moradores de rua,7,12.7,6.3,24.0
+grupo_que_mais_se_beneficia,Escolas carentes,2,3.6,1.0,12.3
+prioridade,Faria a doação de modo indiscriminado,30,54.5,41.5,67.0
+prioridade,Pessoas da sua cidade,16,29.1,18.8,42.1
+prioridade,Pessoas do seu país,5,9.1,3.9,19.6
+prioridade,Pessoas de algum país ou cidade carente,4,7.3,2.9,17.3
+conhece_restaurante,Não,43,78.2,65.6,87.1
+conhece_restaurante,Sim,12,21.8,12.9,34.4
+incentivaria_restaurante,Sim,53,96.4,87.7,99.0
+incentivaria_restaurante,Não,2,3.6,1.0,12.3
+conhece_hospedagem,Não,51,92.7,82.7,97.1
+conhece_hospedagem,Sim,4,7.3,2.9,17.3
+incentivaria_hospedagem,Sim,53,96.4,87.7,99.0
+incentivaria_hospedagem,Não,2,3.6,1.0,12.3
+confiavel_e_seguro,Sim,50,90.9,80.4,96.1
+confiavel_e_seguro,Não,5,9.1,3.9,19.6
+nota,5,29,52.7,39.8,65.3
+nota,4,21,38.2,26.5,51.4
+nota,3,5,9.1,3.9,19.6

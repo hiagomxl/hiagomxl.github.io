@@ -1,0 +1,40 @@
+question,answer,count
+sexo,Masculino,38
+sexo,Feminino,17
+instalaria,Sim,37
+instalaria,Talvez,14
+instalaria,Não,4
+recorrente,Talvez,26
+recorrente,Sim,26
+recorrente,Não,3
+empresas_podem_colaborar,Sim,53
+empresas_podem_colaborar,Não,2
+ja_fez_acao_social,Sim,47
+ja_fez_acao_social,Não,5
+ja_fez_acao_social,"Não, mas pretendo fazer",3
+recebe_informacao,Pouca informação,23
+recebe_informacao,Informações regulares,16
+recebe_informacao,Nenhuma informação,14
+recebe_informacao,Muita informação,2
+grupo_que_mais_se_beneficia,Comunidades carentes,30
+grupo_que_mais_se_beneficia,Orfanatos,9
+grupo_que_mais_se_beneficia,Asilos,7
+grupo_que_mais_se_beneficia,Moradores de rua,7
+grupo_que_mais_se_beneficia,Escolas carentes,2
+prioridade,Faria a doação de modo indiscriminado,30
+prioridade,Pessoas da sua cidade,16
+prioridade,Pessoas do seu país,5
+prioridade,Pessoas de algum país ou cidade carente,4
+conhece_restaurante,Não,43
+conhece_restaurante,Sim,12
+incentivaria_restaurante,Sim,53
+incentivaria_restaurante,Não,2
+conhece_hospedagem,Não,51
+conhece_hospedagem,Sim,4
+incentivaria_hospedagem,Sim,53
+incentivaria_hospedagem,Não,2
+confiavel_e_seguro,Sim,50
+confiavel_e_seguro,Não,5
+nota,5,29
+nota,4,21
+nota,3,5

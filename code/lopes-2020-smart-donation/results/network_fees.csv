@@ -1,0 +1,8 @@
+item,usd,brl,share_of_meal,share_of_platform_fee
+bitcoin_mean,5.1,30.28,1.211,10.568
+bitcoin_median,2.88,17.1,0.684,5.968
+ethereum_mean,0.55,3.27,0.131,1.14
+ethereum_median,0.25,1.48,0.059,0.518
+one_tx_per_meal_year_brl,,88713.58,3.265,
+four_tx_per_meal_year_brl,,354854.33,13.061,
+one_root_per_day_year_brl,,1191.77,0.044,

@@ -1,0 +1,17 @@
+item,value
+naive_vouchers_paid_twice_or_more_of_200,200
+naive_never_accepted,0
+naive_total_acceptances,1997
+atomic_vouchers_paid_twice_or_more_of_200,0
+atomic_never_accepted,0
+atomic_total_acceptances,200
+p_guess_any_active_6_digits_1000000_tries,1.0
+mean_tries_to_hit_6_digits,500.0
+p_guess_any_active_8_base32_1000000_tries,0.0018173360466046118
+mean_tries_to_hit_8_base32,549755813.888
+fraud_cases,271.7
+true_alerts,244.53
+false_alerts,1344.915000000001
+precision,0.15384615384615374
+meals_per_day_at_break_even,384.16438356164383
+peak_redemptions_per_second,0.042684931506849315
