@@ -69,3 +69,4 @@ svg text{font:14px "Public Sans",system-ui,sans-serif;fill:var(--ink)}svg .s{fon
 .scroll{overflow-x:auto;margin:1.5rem 0}table{border-collapse:collapse;width:100%;font-family:"Public Sans",system-ui,sans-serif;font-size:.9rem;line-height:1.45}th,td{text-align:left;vertical-align:top;padding:.5rem .75rem .5rem 0;border-bottom:1px solid var(--line)}
 .paper+.paper{margin-top:2.25rem;grid-column:-2/-1}
 @media print{figure,tr,.eq{break-inside:avoid}h2,h3{break-after:avoid}}
+.l3{fill:none;stroke:var(--soft);stroke-width:2.2;stroke-dasharray:6 4}.t3{font-weight:600}.p1{fill:var(--band);stroke:var(--band)}.p2{fill:var(--ink);stroke:var(--ink)}.p3{fill:var(--soft);stroke:var(--soft)}.op{fill:var(--bg);stroke-width:1.6}.tk{fill:none;stroke:var(--soft);stroke-width:1}.xx{stroke:var(--ink);stroke-width:3;fill:none}.st{fill:var(--ink)}@media(max-width:480px){table{font-size:.8rem}th,td{padding-right:.45rem}}
