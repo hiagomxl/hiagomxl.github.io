@@ -1,0 +1,4 @@
+body{font:17px/1.6 Georgia,"Times New Roman",serif;color:#1c1c1c;background:#fff;max-width:42rem;margin:0 auto;padding:3rem 1.25rem}
+h1{font-size:1.7rem;line-height:1.25;margin:0 0 .4rem}h2{font-size:1.15rem;margin:2.2rem 0 .5rem}
+a{color:#0b4f8a}p{margin:.6rem 0}.meta{color:#555}
+@media(prefers-color-scheme:dark){body{color:#e6e6e6;background:#161616}a{color:#8bbcf0}.meta{color:#aaa}}
