@@ -6,7 +6,11 @@ The track geometry is downloaded from the AWS DeepRacer Community repository.
 import csv, os, subprocess, sys, urllib.request
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
 import numpy as np
+
+# every path below is relative to the folder of the article, whatever the current directory is
+os.chdir(Path(__file__).resolve().parents[1])
 
 TRACK_URL = "https://raw.githubusercontent.com/aws-deepracer-community/deepracer-race-data/main/raw_data/tracks/npy/Oval_track.npy"
 SEEDS = int(sys.argv[1]) if len(sys.argv) > 1 else 30
@@ -48,7 +52,7 @@ def prepare():
     s = np.r_[0, np.cumsum(np.hypot(*np.diff(center, axis=0).T))]
     q = np.linspace(0, s[-1], 401)
     np.savetxt("build/track.txt", np.c_[np.interp(q, s, center[:, 0]), np.interp(q, s, center[:, 1])], fmt="%.6f")
-    subprocess.run("gcc -O3 -march=native -ffast-math deepracer_sim.c -o build/sim -lm", shell=True, check=True)
+    subprocess.run("gcc -O3 -march=native -ffast-math src/deepracer_sim.c -o build/sim -lm", shell=True, check=True)
 
 
 def run(job):
