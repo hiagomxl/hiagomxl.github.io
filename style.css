@@ -48,3 +48,4 @@ button{border:1px solid var(--link);background:none;color:var(--link);padding:.4
 .lang{display:inline-block;border:1px solid var(--link);border-radius:4px;padding:.3rem .8rem;text-decoration:none}.lang:hover{background:var(--mark)}
 .top{align-items:center}.top>span{display:flex;align-items:center;gap:1.25rem}
 .bar+.hero{padding-top:2.5rem}
+.links+.links{margin-top:.6rem}
