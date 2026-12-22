@@ -57,3 +57,15 @@ button{border:1px solid var(--link);background:none;color:var(--link);padding:.4
 .mail ul{position:absolute;z-index:2;left:0;top:calc(100% + .5rem);margin:0;padding:.35rem;list-style:none;background:var(--bg);border:1px solid var(--line);border-radius:6px;box-shadow:0 8px 24px rgb(0 0 0/.16);width:max-content;max-width:calc(100vw - 3rem)}
 .mail li a{display:block;padding:.5rem .75rem;border-radius:4px;text-decoration:none}.mail li a:hover,.mail li a:focus-visible{background:var(--mark)}
 .mail li span{display:block;font-size:.8125rem;color:var(--soft)}
+/* figures and tables */
+.eq span{margin-left:.6rem}
+article ul:not(.refs),article ol{padding-left:1.4rem;margin:0 0 1.1rem}article li{margin:0 0 .45rem}
+figure{margin:2rem 0}figure svg{display:block;width:100%;max-width:36rem;height:auto;margin:0 auto}
+figcaption,caption{font-family:"Public Sans",system-ui,sans-serif;font-size:.875rem;line-height:1.5;color:var(--soft);text-align:left}figcaption{margin-top:.75rem}caption{padding-bottom:.6rem}
+svg text{font:14px "Public Sans",system-ui,sans-serif;fill:var(--ink)}svg .s{font-size:13px;fill:var(--soft)}svg .b{font-weight:600}svg .i{font-style:italic;font-weight:600}svg .a,svg .t1{fill:var(--link);font-weight:600}svg .t2{font-weight:600}
+.bx{fill:var(--bg);stroke:var(--ink)}.bx2{fill:var(--mark);stroke:var(--band)}.ag{fill:none;stroke:var(--soft);stroke-dasharray:4 4}.ln{fill:none;stroke:var(--ink);stroke-width:1.3}.lr{fill:none;stroke:var(--band);stroke-width:1.8}.ar{fill:var(--ink)}
+.gr{stroke:var(--line);fill:none}.dash{stroke:var(--soft);stroke-dasharray:4 4;fill:none}.l1,.l2{fill:none;stroke-width:2.2}.l1{stroke:var(--band)}.l2{stroke:var(--ink)}.f1{fill:var(--band);opacity:.2}.f2{fill:var(--ink);opacity:.16}.r1{fill:var(--band)}.r2{fill:var(--soft)}.er{stroke:var(--ink);stroke-width:1.5;fill:none}
+.eq{padding:.9rem 1.1rem;background:var(--mark);border-radius:4px;line-height:1.9}.eq span{white-space:nowrap;color:var(--soft)}
+.scroll{overflow-x:auto;margin:1.5rem 0}table{border-collapse:collapse;width:100%;font-family:"Public Sans",system-ui,sans-serif;font-size:.9rem;line-height:1.45}th,td{text-align:left;vertical-align:top;padding:.5rem .75rem .5rem 0;border-bottom:1px solid var(--line)}
+.paper+.paper{margin-top:2.25rem;grid-column:-2/-1}
+@media print{figure,tr,.eq{break-inside:avoid}h2,h3{break-after:avoid}}
